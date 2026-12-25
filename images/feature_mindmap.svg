@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="hub" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+    <style>
+      .t { font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #f8fafc; letter-spacing: 0.5px; }
+      .subtitle { font-size: 12.5px; fill: #94a3b8; }
+      .hub-t { font-size: 18px; font-weight: 700; fill: #ffffff; }
+      .hub-s { font-size: 12px; fill: #dbeafe; }
+      .card-t { font-size: 15px; font-weight: 700; fill: #f1f5f9; }
+      .card-b { font-size: 12.5px; fill: #cbd5e1; }
+      .badge { font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="1198" height="678" rx="22" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="600" cy="355" r="320" fill="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="600" y="48" text-anchor="middle" class="t title">全域数据采集与AI创作神器 · 功能全景图</text>
+  <text x="600" y="72" text-anchor="middle" class="t subtitle">Chrome / Edge MV3 原生侧边栏 · 17 大平台微内核架构 · 采集 + 获客 + 创作 + MCP 一体化</text>
+
+  <!-- Smooth Bezier Connectors -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M 480 340 C 420 340, 410 185, 360 185" stroke="#38bdf8"/>
+    <path d="M 480 355 C 425 355, 415 355, 360 355" stroke="#10b981"/>
+    <path d="M 480 370 C 420 370, 410 525, 360 525" stroke="#f59e0b"/>
+    <path d="M 720 340 C 780 340, 790 185, 840 185" stroke="#a78bfa"/>
+    <path d="M 720 355 C 775 355, 785 355, 840 355" stroke="#fb7185"/>
+    <path d="M 720 370 C 780 370, 790 525, 840 525" stroke="#22d3ee"/>
+  </g>
+  <!-- Connector Dots -->
+  <g>
+    <circle cx="360" cy="185" r="4.5" fill="#38bdf8"/>
+    <circle cx="360" cy="355" r="4.5" fill="#10b981"/>
+    <circle cx="360" cy="525" r="4.5" fill="#f59e0b"/>
+    <circle cx="840" cy="185" r="4.5" fill="#a78bfa"/>
+    <circle cx="840" cy="355" r="4.5" fill="#fb7185"/>
+    <circle cx="840" cy="525" r="4.5" fill="#22d3ee"/>
+  </g>
+
+  <!-- Center Hub -->
+  <g filter="url(#shadow)">
+    <rect x="478" y="295" width="244" height="120" rx="18" fill="url(#hub)" stroke="#93c5fd" stroke-width="1.5" stroke-opacity="0.6"/>
+    <text x="600" y="338" text-anchor="middle" class="t hub-t">全域数据采集与</text>
+    <text x="600" y="363" text-anchor="middle" class="t hub-t">AI 创作神器</text>
+    <text x="600" y="392" text-anchor="middle" class="t hub-s">v1.2.2 · WXT + Vue 3 + TS</text>
+  </g>
+
+  <!-- Left 1: 国内社媒电商 -->
+  <g filter="url(#shadow)">
+    <rect x="42" y="115" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="42" y="115" width="6" height="140" rx="3" fill="#38bdf8"/>
+    <text x="68" y="146" class="t card-t">国内社媒电商采集 (5 站)</text>
+    <text x="68" y="174" class="t card-b">• 抖音：作品 / 主页 / 评论 / 无水印直链</text>
+    <text x="68" y="198" class="t card-b">• 哔哩哔哩：搜索 / UP主 / 楼中楼穿透</text>
+    <text x="68" y="222" class="t card-b">• 小红书：双引擎去重 &amp; 起始序号续采</text>
+    <text x="68" y="244" class="t card-b">• 淘宝 / 天猫 / 京东：商品 / 店铺 / 评价</text>
+  </g>
+
+  <!-- Left 2: 欧美跨境出海 -->
+  <g filter="url(#shadow)">
+    <rect x="42" y="285" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="42" y="285" width="6" height="140" rx="3" fill="#10b981"/>
+    <text x="68" y="316" class="t card-t">欧美跨境出海选品 (7 站)</text>
+    <text x="68" y="344" class="t card-b">• TikTok：视频 / 主页 / 图文 / 多语言导出</text>
+    <text x="68" y="368" class="t card-b">• Amazon：/sp?seller 真实商家 31 列报表</text>
+    <text x="68" y="392" class="t card-b">• eMAG / Cdiscount / ManoMano 泛欧</text>
+    <text x="68" y="414" class="t card-b">• BOL / Fyndiq：多国货币与规格清洗</text>
+  </g>
+
+  <!-- Left 3: AI 创作者自动发布 -->
+  <g filter="url(#shadow)">
+    <rect x="42" y="455" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="42" y="455" width="6" height="140" rx="3" fill="#f59e0b"/>
+    <text x="68" y="486" class="t card-t">AI 创作者自动发布 (4 站)</text>
+    <text x="68" y="514" class="t card-b">• 抖音创作者：1080×1440 大字报 &amp; 长文</text>
+    <text x="68" y="538" class="t card-b">• 小红书创作者：卡片录入 &amp; 排版发布</text>
+    <text x="68" y="562" class="t card-b">• 微信视频号：Shadow DOM 成片自动发表</text>
+    <text x="68" y="584" class="t card-b">• CSDN：Markdown 注入与元数据发布</text>
+  </g>
+
+  <!-- Right 1: AI 评论获客与工作流 -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="115" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="1152" y="115" width="6" height="140" rx="3" fill="#a78bfa"/>
+    <text x="862" y="146" class="t card-t">AI 评论获客与工作流</text>
+    <text x="862" y="174" class="t card-b">• 智谱 GLM-4-Flash / OpenAI / 本地中枢</text>
+    <text x="862" y="198" class="t card-b">• 小智能体工作流引擎，支持导入导出</text>
+    <text x="862" y="222" class="t card-b">• 跨行业动态意向裁决，克制答疑引流</text>
+    <text x="862" y="244" class="t card-b">• Google Gemini 网页直发消息与捕获</text>
+  </g>
+
+  <!-- Right 2: 分流代理与多标签防封 -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="285" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="1152" y="285" width="6" height="140" rx="3" fill="#fb7185"/>
+    <text x="862" y="316" class="t card-t">分流代理与多标签防封</text>
+    <text x="862" y="344" class="t card-b">• PAC 按平台分流 HTTP/HTTPS 代理</text>
+    <text x="862" y="368" class="t card-b">• 真实 Tab ID 主从隔离，防抢跑误杀</text>
+    <text x="862" y="392" class="t card-b">• 验证码蜂鸣红框暂停，滑过后 1s 续采</text>
+    <text x="862" y="414" class="t card-b">• 已采笔记免点击跳过，防风控限频</text>
+  </g>
+
+  <!-- Right 3: 数据大屏与 MCP 桥接 -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="455" width="318" height="140" rx="14" fill="#131c31" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="1152" y="455" width="6" height="140" rx="3" fill="#22d3ee"/>
+    <text x="862" y="486" class="t card-t">数据大屏与 API / MCP 桥接</text>
+    <text x="862" y="514" class="t card-b">• IndexedDB 本地海量存储 &amp; 自动去重</text>
+    <text x="862" y="538" class="t card-b">• ECharts BI 词云大屏 &amp; 流式 Excel 导出</text>
+    <text x="862" y="562" class="t card-b">• WebSocket 双向桥接插件中枢工作台</text>
+    <text x="862" y="584" class="t card-b">• Webhook 实时推送 &amp; MCP/Skill 驱动</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="644" text-anchor="middle" class="t subtitle">本地优先 · 零上传隐私数据 · ZIP 一键覆盖升级无损保留 · 官方文档 https://luhalu.cn/doc/plugin.html</text>
+</svg>

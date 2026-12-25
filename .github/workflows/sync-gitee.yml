@@ -1,0 +1,185 @@
+name: Sync to Gitee
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - '*'
+  release:
+    types:
+      - published
+      - edited
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push branch and tags to Gitee
+        env:
+          GITEE_OWNER: ${{ vars.GITEE_OWNER }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GITEE_OWNER}" ] || [ -z "${GITEE_TOKEN}" ]; then
+            echo "::error::Missing GITEE_OWNER variable or GITEE_TOKEN secret."
+            exit 1
+          fi
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          REMOTE_URL="https://${GITEE_OWNER}:${GITEE_TOKEN}@gitee.com/${GITEE_OWNER}/${REPO_NAME}.git"
+          git fetch origin main --tags
+          GIT_TERMINAL_PROMPT=0 git push --force "${REMOTE_URL}" refs/remotes/origin/main:refs/heads/main
+          GIT_TERMINAL_PROMPT=0 git push --force --tags "${REMOTE_URL}"
+
+      - name: Sync GitHub Release and assets to Gitee
+        if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+        env:
+          GITEE_OWNER: ${{ vars.GITEE_OWNER }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GITCODE_OWNER: ${{ vars.GITCODE_OWNER }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -u - <<'PY'
+          import json
+          import os
+          import subprocess
+          import tempfile
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          owner = os.environ["GITEE_OWNER"]
+          token = os.environ["GITEE_TOKEN"]
+          gitcode_owner = os.environ.get("GITCODE_OWNER") or owner
+          gh_repo = os.environ["GITHUB_REPOSITORY"]
+          repo = gh_repo.split("/", 1)[1]
+          event_name = os.environ["GITHUB_EVENT_NAME"]
+          event_path = os.environ["GITHUB_EVENT_PATH"]
+          gh_token = os.environ.get("GITHUB_TOKEN", "")
+          max_bytes = 95 * 1024 * 1024  # Gitee free attachment cap ~100MB
+
+          def api_req(method, url, payload=None, extra_headers=None):
+              data = None
+              headers = {"User-Agent": "github-gitee-sync"}
+              if extra_headers:
+                  headers.update(extra_headers)
+              if payload is not None:
+                  data = json.dumps(payload).encode("utf-8")
+                  headers["Content-Type"] = "application/json;charset=UTF-8"
+              req = urllib.request.Request(url, data=data, headers=headers, method=method)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      raw = resp.read().decode("utf-8")
+                      return resp.status, (json.loads(raw) if raw else {})
+              except urllib.error.HTTPError as e:
+                  raw = e.read().decode("utf-8", errors="replace")
+                  return e.code, raw
+
+          if event_name == "release":
+              with open(event_path, "r", encoding="utf-8") as f:
+                  rel = json.load(f)["release"]
+          else:
+              print("[0/4] Fetching latest GitHub release for manual sync...", flush=True)
+              gh_headers = {"Accept": "application/vnd.github+json"}
+              if gh_token:
+                  gh_headers["Authorization"] = f"Bearer {gh_token}"
+              st, rel = api_req("GET", f"https://api.github.com/repos/{gh_repo}/releases/latest", extra_headers=gh_headers)
+              if st == 404:
+                  print("No published GitHub release found; skipping release sync.", flush=True)
+                  raise SystemExit(0)
+              if st != 200 or not isinstance(rel, dict) or not rel.get("tag_name"):
+                  raise RuntimeError(f"Failed to fetch latest GitHub release ({st}): {rel}")
+
+          tag = rel["tag_name"]
+          name = rel.get("name") or tag
+          body = (rel.get("body") or "").strip()
+          assets = rel.get("assets") or []
+
+          mirror_lines = [
+              f"- **GitCode 国内高速下载（推荐，免登录）**：https://gitcode.com/{gitcode_owner}/{repo}/releases",
+          ]
+          for a in assets:
+              size_mb = a.get("size", 0) / (1024 * 1024)
+              mirror_lines.append(f"- **GitHub 全球直连**：[{a['name']}]({a['browser_download_url']}) ({size_mb:.2f} MB)")
+
+          if "### 高速下载镜像" not in body:
+              body = (body + "\n\n### 高速下载镜像（免登录直下）\n" + "\n".join(mirror_lines)).strip()
+
+          api_base = f"https://gitee.com/api/v5/repos/{owner}/{repo}"
+          token_q = urllib.parse.quote(token, safe="")
+          encoded_tag = urllib.parse.quote(tag, safe="")
+
+          print(f"[1/4] Checking existing Gitee release for tag {tag}...", flush=True)
+          status, existing = api_req("GET", f"{api_base}/releases/tags/{encoded_tag}?access_token={token_q}")
+
+          if status == 200 and isinstance(existing, dict) and existing.get("id"):
+              rel_id = existing["id"]
+              print(f"[2/4] Updating existing Gitee release id={rel_id}...", flush=True)
+              st, res = api_req("PATCH", f"{api_base}/releases/{rel_id}", {
+                  "access_token": token,
+                  "tag_name": tag,
+                  "name": name,
+                  "body": body,
+              })
+              if st not in (200, 201):
+                  raise RuntimeError(f"Update Gitee release failed ({st}): {res}")
+          else:
+              print(f"[2/4] Creating Gitee release for tag {tag}...", flush=True)
+              st, res = api_req("POST", f"{api_base}/releases", {
+                  "access_token": token,
+                  "tag_name": tag,
+                  "name": name,
+                  "body": body,
+                  "target_commitish": "main",
+              })
+              if st not in (200, 201) or not isinstance(res, dict) or not res.get("id"):
+                  raise RuntimeError(f"Create Gitee release failed ({st}): {res}")
+              rel_id = res["id"]
+
+          st, existing_files = api_req("GET", f"{api_base}/releases/{rel_id}/attach_files?access_token={token_q}")
+          existing_map = {}
+          if st == 200 and isinstance(existing_files, list):
+              for ef in existing_files:
+                  if ef.get("name") and ef.get("id"):
+                      existing_map[ef["name"]] = ef["id"]
+
+          with tempfile.TemporaryDirectory() as tmpdir:
+              for a in assets:
+                  fname = a["name"]
+                  size = a.get("size", 0)
+                  if size > max_bytes:
+                      print(f"Skipping large asset {fname} ({size} bytes) for Gitee.", flush=True)
+                      continue
+                  local_path = os.path.join(tmpdir, fname)
+                  print(f"[3/4] Downloading {fname} ({size} bytes) from GitHub...", flush=True)
+                  subprocess.run([
+                      "curl", "-fsSL", "--connect-timeout", "20", "--max-time", "120",
+                      "-o", local_path, a["browser_download_url"],
+                  ], check=True)
+                  if fname in existing_map:
+                      print(f"Removing previous Gitee attachment {fname} (id={existing_map[fname]})...", flush=True)
+                      api_req("DELETE", f"{api_base}/releases/{rel_id}/attach_files/{existing_map[fname]}?access_token={token_q}")
+                  print(f"[4/4] Uploading {fname} to Gitee release id={rel_id} (best-effort, 60s cap)...", flush=True)
+                  try:
+                      subprocess.run([
+                          "curl", "-fsS", "--http1.1", "-H", "Expect:",
+                          "--connect-timeout", "15", "--max-time", "60",
+                          "-X", "POST",
+                          f"{api_base}/releases/{rel_id}/attach_files",
+                          "-F", f"access_token={token}",
+                          "-F", f"file=@{local_path}",
+                      ], check=True)
+                      print(f"Uploaded {fname} to Gitee release {tag}.", flush=True)
+                  except subprocess.CalledProcessError as exc:
+                      print(f"::warning::Gitee attach_files upload failed/timed out for {fname} (exit {exc.returncode}); fallback GitCode/GitHub mirror links are already published in the Gitee release notes.", flush=True)
+          PY

@@ -1,0 +1,143 @@
+name: Sync to GitCode
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - '*'
+  release:
+    types:
+      - published
+      - edited
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push branch and tags to GitCode
+        env:
+          GITCODE_OWNER: ${{ vars.GITCODE_OWNER }}
+          GITCODE_TOKEN: ${{ secrets.GITCODE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GITCODE_OWNER}" ] || [ -z "${GITCODE_TOKEN}" ]; then
+            echo "::error::Missing GITCODE_OWNER variable or GITCODE_TOKEN secret."
+            exit 1
+          fi
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          REMOTE_URL="https://${GITCODE_OWNER}:${GITCODE_TOKEN}@gitcode.com/${GITCODE_OWNER}/${REPO_NAME}.git"
+          git fetch origin main --tags
+          GIT_TERMINAL_PROMPT=0 git push --force "${REMOTE_URL}" refs/remotes/origin/main:refs/heads/main
+          GIT_TERMINAL_PROMPT=0 git push --force --tags "${REMOTE_URL}"
+
+      - name: Sync GitHub Release and assets to GitCode
+        if: github.event_name == 'release'
+        env:
+          GITCODE_OWNER: ${{ vars.GITCODE_OWNER }}
+          GITCODE_TOKEN: ${{ secrets.GITCODE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+          import tempfile
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          owner = os.environ["GITCODE_OWNER"]
+          token = os.environ["GITCODE_TOKEN"]
+          repo = os.environ["GITHUB_REPOSITORY"].split("/", 1)[1]
+          event_path = os.environ["GITHUB_EVENT_PATH"]
+
+          with open(event_path, "r", encoding="utf-8") as f:
+              event = json.load(f)
+
+          rel = event["release"]
+          tag = rel["tag_name"]
+          name = rel.get("name") or tag
+          body = (rel.get("body") or "").strip() or name
+          release_status = "pre" if rel.get("prerelease") else "latest"
+          assets = rel.get("assets") or []
+
+          api_base = f"https://api.gitcode.com/api/v5/repos/{owner}/{repo}"
+          token_q = urllib.parse.quote(token, safe="")
+          encoded_tag = urllib.parse.quote(tag, safe="")
+
+          def api_req(method, url, payload=None):
+              data = None
+              headers = {"User-Agent": "github-gitcode-sync"}
+              if payload is not None:
+                  data = json.dumps(payload).encode("utf-8")
+                  headers["Content-Type"] = "application/json"
+              req = urllib.request.Request(url, data=data, headers=headers, method=method)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      raw = resp.read().decode("utf-8")
+                      return resp.status, (json.loads(raw) if raw else {})
+              except urllib.error.HTTPError as e:
+                  raw = e.read().decode("utf-8", errors="replace")
+                  return e.code, raw
+
+          status, existing = api_req("GET", f"{api_base}/releases/tags/{encoded_tag}?access_token={token_q}")
+
+          if status == 200 and isinstance(existing, dict) and existing.get("tag_name"):
+              st, res = api_req("PATCH", f"{api_base}/releases/{encoded_tag}?access_token={token_q}", {
+                  "name": name,
+                  "body": body,
+                  "release_status": release_status,
+              })
+              if st not in (200, 201):
+                  raise RuntimeError(f"Update GitCode release failed ({st}): {res}")
+          else:
+              st, res = api_req("POST", f"{api_base}/releases?access_token={token_q}", {
+                  "tag_name": tag,
+                  "target_commitish": "main",
+                  "name": name,
+                  "body": body,
+                  "release_status": release_status,
+              })
+              if st not in (200, 201):
+                  raise RuntimeError(f"Create GitCode release failed ({st}): {res}")
+              existing = res if isinstance(res, dict) else {}
+
+          existing_assets = existing.get("assets") if isinstance(existing, dict) else []
+          existing_map = {}
+          if isinstance(existing_assets, list):
+              for ef in existing_assets:
+                  if not isinstance(ef, dict):
+                      continue
+                  ef_name = ef.get("name") or ef.get("file_name")
+                  ef_id = ef.get("id") or ef.get("attach_file_id")
+                  if ef_name and ef_id:
+                      existing_map[ef_name] = ef_id
+
+          with tempfile.TemporaryDirectory() as tmpdir:
+              for a in assets:
+                  fname = a["name"]
+                  local_path = os.path.join(tmpdir, fname)
+                  subprocess.run(["curl", "-fsSL", "-o", local_path, a["browser_download_url"]], check=True)
+                  if fname in existing_map:
+                      api_req("DELETE", f"{api_base}/releases/{encoded_tag}/attach_files/{existing_map[fname]}?access_token={token_q}")
+                  fname_q = urllib.parse.quote(fname, safe="")
+                  st, upload_info = api_req("GET", f"{api_base}/releases/{encoded_tag}/upload_url?access_token={token_q}&file_name={fname_q}")
+                  if st not in (200, 201) or not isinstance(upload_info, dict) or not upload_info.get("url"):
+                      raise RuntimeError(f"Get GitCode upload_url failed for {fname} ({st}): {upload_info}")
+                  curl_cmd = ["curl", "-fsS", "-X", "PUT"]
+                  upload_headers = upload_info.get("headers") or {}
+                  for hk, hv in upload_headers.items():
+                      curl_cmd.extend(["-H", f"{hk}: {hv}"])
+                  curl_cmd.extend(["--upload-file", local_path, upload_info["url"]])
+                  subprocess.run(curl_cmd, check=True)
+                  print(f"Uploaded {fname} to GitCode release {tag}.")
+          PY
