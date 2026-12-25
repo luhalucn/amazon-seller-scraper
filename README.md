@@ -1,59 +1,59 @@
 <div align="center">
 
-<img src="images/logo.png" width="112" alt="全域数据采集与AI创作神器 Logo" />
+<img src="images/logo.png" width="108" alt="亚马逊商家详细信息采集软件 Logo" />
 
-# 全域数据采集与AI创作神器
+# 亚马逊商家详细信息采集软件
 
-<h3>把 17 大社媒、跨境与创作者平台，装进你的 Chrome / Edge 原生侧边栏</h3>
+<h3>覆盖全球 24 国站点的一键式亚马逊卖家工商档案采集桌面工作台</h3>
 
 <p>
-  <a href="https://luhalu.cn/doc/plugin.html">
-    <img src="images/badge_cta.svg" height="34" alt="觉得好用？点右上角 Star 支持持续迭代" />
+  <a href="https://luhalu.cn/doc/amazon.html">
+    <img src="images/badge_cta.svg" height="34" alt="立即查看使用指南与官方下载" />
   </a>
 </p>
 
 <p>
-  <img src="images/badges_row.svg" height="24" alt="v1.2.2 · Chrome/Edge MV3 · 17 大核心平台 · WXT + Vue 3 + TS · 官方图文手册" />
+  <img src="images/badges_row.svg" height="24" alt="v1.0.0 · Windows 桌面便携版 · 24 国亚马逊站点 · SQLite WAL + Excel · 官方手册" />
 </p>
 
-<p><a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin.html">官网试用引导</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a> · <a href="https://luhalu.cn/doc/products.html">全部产品中心</a></p>
+<p><a href="https://luhalu.cn/doc/intro-amazon.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/amazon.html">官网试用引导</a> · <a href="https://gitcode.com/luhalucn/amazon-seller-scraper/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/amazon-seller-scraper/releases/latest">GitHub 下载</a> · <a href="https://luhalu.cn/doc/products.html">全部产品中心</a></p>
 
-<p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。无需部署复杂爬虫集群，即可在浏览器原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
+<p><strong>亚马逊商家详细信息采集软件</strong> 是一款面向跨境电商选品、供应链开发与 B2B 商家调研场景的 Windows 桌面采集工具。内置 <strong>SQLite WAL 高并发引擎、三层 HTTP 传输降级架构与智能代理 IP 管理池</strong>，只需输入关键词或导入 ASIN / Seller ID，即可一键完成 <strong>「搜索商品 → 提取店铺与 AOD 跟卖 → 采集工商详情与邮箱」</strong> 全流程，并导出中文美化格式 Excel 报表。</p>
 
 <br />
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <h4>🇨🇳 国内社媒采集</h4>
-      <sub>抖音 · 哔哩哔哩 · 小红书<br />淘宝/天猫 · 京东全链路提取</sub>
+      <h4>🌍 24 国站点全覆盖</h4>
+      <sub>美 / 加 / 墨 / 巴 · 英 / 德 / 法 / 意 / 西<br />内置本土邮编与 21 国自营过滤</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>🌍 欧美跨境选品</h4>
-      <sub>TikTok · Amazon · eMAG<br />Cdiscount · ManoMano · BOL · Fyndiq</sub>
+      <h4>⚡ 三步流程 + AOD 跟卖</h4>
+      <sub>一键全流程 (1→2→3)<br />收紧 BuyBox 防广告污染 · 失败重试</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>✍️ AI 创作自动发布</h4>
-      <sub>抖音 / 小红书 / 视频号 / CSDN<br />成文出卡 + 拟人注入一键发布</sub>
+      <h4>🔀 三层 HTTP 传输引擎</h4>
+      <sub>curl_cffi → requests → curl.exe<br />指纹轮换 · 死代理快速熔断</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <h4>🤖 评论获客工作流</h4>
-      <sub>智谱 GLM-4-Flash / OpenAI / AGY<br />跨行业动态意向裁决与自动回复</sub>
+      <h4>🛡️ 智能代理 IP 池</h4>
+      <sub>多行代理缓冲 · 提取限流 · TTL<br />Captcha / 失效节点即刻淘汰</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>🛡️ 分流代理与防封</h4>
-      <sub>PAC 按平台独立 HTTP 代理<br />多标签主从隔离 · 验证码自愈</sub>
+      <h4>🏢 工商档案与邮箱清洗</h4>
+      <sub>公司名 / 税号 / 地址 / 电话 / 邮箱<br />多语种国家智能推断去噪</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>📊 BI 大屏与 MCP 桥接</h4>
-      <sub>IndexedDB 海量存储 · 流式 Excel<br />WebSocket 遥控 · Webhook 推送</sub>
+      <h4>📊 SQLite WAL + Excel</h4>
+      <sub>历史 JSON 无感迁移 · 原子写盘<br />全文检索分页 · 中文美化 .xlsx</sub>
     </td>
   </tr>
 </table>
 
-<p><code>本地存储优先</code> · <code>无损覆盖升级</code> · <code>17 大平台微内核</code> · <code>原生 Side Panel</code></p>
+<p><code>免装 Python 环境</code> · <code>本地 127.0.0.1 服务</code> · <code>四重 CSRF 防护</code> · <code>Nuitka 原生编译</code></p>
 
 </div>
 
@@ -61,27 +61,20 @@
 
 ## 界面演示
 
-> 以下均为插件真实运行界面截图（无示意图）。
+<p align="center">
+  <sub>现代本地 Web 采集工作台 · 24 国站点切换、一键三步流水线、关键词批量导入与实时日志</sub><br />
+  <img src="images/showcase_workbench.png" width="100%" alt="亚马逊商家信息采集工作台" />
+</p>
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <sub>账号中心、新手引导与双端会员矩阵</sub><br />
-      <img src="images/showcase_popup_center.png" width="100%" alt="账号与会员中心" />
+      <sub>代理 IP 池、站点 Cookie、并发线程与 AOD 跟卖参数配置</sub><br />
+      <img src="images/showcase_proxy_config.png" width="100%" alt="代理 IP 池与并发参数配置" />
     </td>
     <td width="50%" align="center">
-      <sub>全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）</sub><br />
-      <img src="images/showcase_ai_settings.png" width="100%" alt="AI 大模型配置" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <sub>PAC 按平台分流 HTTP / HTTPS 代理配置</sub><br />
-      <img src="images/showcase_proxy_settings.png" width="100%" alt="按平台分流代理" />
-    </td>
-    <td width="50%" align="center">
-      <sub>全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢</sub><br />
-      <img src="images/showcase_api_hub.png" width="100%" alt="API 与 MCP 中枢" />
+      <sub>零跨域官网网页扫码授权 / 本页扫码 / 账密与卡密激活</sub><br />
+      <img src="images/showcase_web_login.png" width="100%" alt="账号登录与会员授权弹窗" />
     </td>
   </tr>
 </table>
@@ -91,130 +84,131 @@
 ## 核心特性全景
 
 <p align="center">
-  <img src="images/feature_mindmap.svg" alt="全域数据采集与AI创作神器功能全景图" width="100%" />
+  <img src="images/feature_mindmap.svg" alt="亚马逊商家详细信息采集软件功能全景图" width="100%" />
 </p>
 
-### 功能速览
+### 三步全流程与功能速览
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🇨🇳 国内社媒与电商采集 (5 站)</h4>
+      <h4>1️⃣ 第一步：关键词批量搜索 ASIN</h4>
       <ul>
-        <li><b>抖音</b>：搜索/主页/评论采集、无水印直链、AI 评论回复</li>
-        <li><b>哔哩哔哩</b>：搜索翻页、UP主空间、Shadow DOM 楼中楼穿透</li>
-        <li><b>小红书</b>：大概/详细双引擎、起始序号续采、已采免点跳过</li>
-        <li><b>淘宝 / 天猫 &amp; 京东</b>：商品、店铺、评价多维度提取与直链净化</li>
+        <li>支持多行手动输入或导入 TXT 关键词列表</li>
+        <li>自定义每词采集页数，或勾选「采集到底」</li>
+        <li>内置各站点本土推荐邮编（如 US <code>10001</code>），配合 Cookie 稳定配送地</li>
+        <li>支持跳过第一步直接导入外部 ASIN 列表</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🌍 欧美跨境出海选品 (7 站)</h4>
+      <h4>2️⃣ 第二步：提取店铺与 AOD 跟卖</h4>
       <ul>
-        <li><b>TikTok</b>：视频/主页/图文/评论采集、多语言导出与 AI 回复</li>
-        <li><b>Amazon</b>：<code>/sp?seller=ID</code> 真实商家档案提取与 31 列报表</li>
-        <li><b>泛欧 5 站</b>：eMAG · Cdiscount · ManoMano · BOL · Fyndiq</li>
-        <li>多国货币清洗、类目规格分析图表与页数/深采精细控制</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>✍️ AI 创作者自动发布 (4 站)</h4>
-      <ul>
-        <li><b>抖音创作者</b>：1080×1440 Canvas 大字报与深度长文双模式</li>
-        <li><b>小红书创作者</b>：AI 图文规划、卡片录入、排版与自动发布</li>
-        <li><b>微信视频号</b>：Wujie Shadow DOM 上传、短标题合规注入</li>
-        <li><b>CSDN 创作者</b>：Markdown 拟人注入、元数据配置与发布</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 智能获客与工作流引擎</h4>
-      <ul>
-        <li>默认推荐<b>智谱 GLM-4-Flash</b>（免费高可用），兼容 OpenAI / 本地中枢</li>
-        <li>内置<b>小智能体工作流方案中心</b>，支持导入导出（自动脱敏 Key）</li>
-        <li>AI 100% 动态裁决意向并克制答疑，杜绝生硬推销词被限频</li>
-        <li>联动 <b>Google Gemini</b> 网页端直接发消息与流式回复捕获</li>
+        <li>收紧版 BuyBox 解析器，严格杜绝广告位与关联模块误污染</li>
+        <li>可选开启 <b>AOD 跟卖卖家提取</b>，挖掘自营占坑与多卖家商品</li>
+        <li>内置 <b>21 国官方自营 Seller ID</b>，自动过滤亚马逊自营仅留第三方商家</li>
+        <li>支持直接导入外部 Seller ID 列表</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ 防风控与多标签隔离</h4>
+      <h4>3️⃣ 第三步：商家工商详情与邮箱</h4>
       <ul>
-        <li>真实 Chrome <code>tabId</code> 主从归属隔离，防多开抢跑与卸载误杀</li>
-        <li>PAC 按平台独立分流代理，跨境走代理、国内日常保持直连</li>
-        <li>验证码自动暂停并蜂鸣红框提醒，手动滑过后 1 秒无缝续采</li>
-        <li>Draft.js 安全 <code>DataTransfer</code> 粘贴，防评论区崩溃</li>
+        <li>深度解析商家档案页法定公司名称、注册号/VAT、营业地址</li>
+        <li>提取公开客服电话与电子邮箱，自动过滤无效噪声与占位符</li>
+        <li>多语种国家字段智能推断，归一化整理跨站商家数据</li>
+        <li>每步均支持<b>失败项一键重试</b>与断点增量继续</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>📊 BI 数据大屏与外部联动</h4>
+      <h4>🛡️ 代理池与多通道传输</h4>
       <ul>
-        <li>本地 IndexedDB 海量持久化存储，支持断点续采与复合索引去重</li>
-        <li>内置 ECharts BI 统计与词云大屏，一键流式导出 Excel / CSV</li>
-        <li>WebSocket 优先长连接桥接「插件中枢软件」，受阻自动回退长轮询</li>
-        <li>开放 Webhook 实时推送与 MCP / Skill 工具接口，供 AI 智能体调用</li>
+        <li><code>curl_cffi</code> → <code>requests</code> → <code>curl.exe</code> 自动降级兜底</li>
+        <li>支持提取 API 链接或直填 <code>IP:PORT</code> 多行代理，留空直连</li>
+        <li>自定义代理池上限、单 IP 并发、TTL 存活与 ±30% 随机访问延迟</li>
+        <li>遇验证码（Captcha）或死链立即淘汰并熔断，保护采集吞吐</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💾 SQLite WAL 与美化导出</h4>
+      <ul>
+        <li>SQLite WAL 模式支持高并发采集读写，防止锁库与数据丢失</li>
+        <li>原子写盘保护，兼容历史 JSON 数据自动无感迁移入库</li>
+        <li>内置 ASIN / 店铺 / 邮箱 / 电话快速检索、全文匹配与分页浏览</li>
+        <li>三步数据均可一键导出排版美观的中文表头 <code>.xlsx</code> Excel 报表</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔐 安全本地控制台与便携交付</h4>
+      <ul>
+        <li>默认绑定 <code>127.0.0.1</code> 本地回环地址，搭配四重 CSRF 防护</li>
+        <li>桌面小窗一键启停与状态提示，另保留 <code>--legacy-tk</code> 传统界面模式</li>
+        <li>Nuitka 原生编译绿色便携包，解压即用无需配置 Python 环境</li>
+        <li>实时分级日志监控与「打开本地输出目录」快捷入口</li>
       </ul>
     </td>
   </tr>
 </table>
 
-### 17 大核心平台能力矩阵
-
-| 分类 | 平台 | 核心能力 |
-| :--- | :--- | :--- |
-| **国内社媒与电商 (5)** | 抖音、哔哩哔哩、小红书、淘宝/天猫、京东 | 关键词/主页/单品批量采集、楼中楼评论展开、无水印直链、历史已采免点击跳过、跨子域同步 |
-| **欧美跨境出海 (7)** | TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq | 多国站点翻页、Amazon 真实商家主页提取、多语言/多币种清洗、规格图表、31 列标准导出 |
-| **AI 创作者发布 (4)** | 抖音创作者、小红书创作者、微信视频号、CSDN | 主题自动成文、Canvas 大字报渲染、Shadow DOM 跨 Realm 注入、热词/BGM 关联、一键发布 |
-| **AI 对话与捕获 (1)** | Google Gemini (`gemini.google.com`) | 直接操控网页端发送消息、实时监测生成完成态并自动捕获完整回复 |
-
 <details>
-<summary>展开完整技术规格与架构亮点</summary>
+<summary>展开完整技术规格与模块架构</summary>
 
 <br />
 
-- **微内核模块化架构**：17 个平台均以自描述 Manifest 模块组织于 `src/platforms/`，新增平台无需耦合核心调度器。
-- **双环境隔离与安全性**：MAIN World 拦截器仅负责无侵入数据捕获，严禁调用 `console.warn/error` 污染扩展错误面板；Content Script 与 Side Panel 通过独立消息协议通信，禁止侧边栏直接操作宿主 DOM。
-- **高可靠评论自动回复**：针对 Draft.js / 富文本编辑器构造完整 `DataTransfer` 剪贴板粘贴事件与激活态防抖，杜绝直接修改 DOM 引发的 React `ErrorBoundary` 崩溃；并内置防重记录库，清空采集数据时严格保护 `replied_videos`。
-- **小红书防风控机制**：任务行支持末尾起始序号（如 `https://xhslink.cn/... 50`），进入详情点击前自动比对本地数据库跳过已采笔记，降低 `300013` 风控概率。
-- **主从标签页归属隔离**：所有跨页批量任务通过真实 Chrome `tabId` 盖章绑定，即使右键复制标签页（Duplicate Tab）也能严格隔离任务，关闭副标签页绝不会误杀主标签运行中任务。
-- **跨通道 AI 与工作流**：Content Script 自动走 Background IPC 穿透访问本地中枢，避免宿主页面 Mixed Content / CORS 阻断；JSON 解析节点遵循 Fail-Closed 安全原则。
-- **回归测试体系**：内置 `test:auth`、`test:ai`、`test:tab-isolation`、`test:url`、`test:douyin`、`test:xhs`、`test:tiktok`、`test:bilibili`、`test:amazon` 等多模块自动化测试套件。
+- **核心模块分层**：
+  - `sites.py`：全球 24 国亚马逊站点注册表、21 国官方自营 ID 识别、多语种国家推断。
+  - `proxy_pool.py`：多行缓冲、提取限流、TTL 过期回收、Captcha / 死链即刻淘汰。
+  - `http_transport.py`：三层通道（`curl_cffi` → `requests` → `curl.exe`）与指纹轮换、死代理快速熔断。
+  - `parsers.py`：搜索列表、收紧版 BuyBox、AOD 跟卖弹窗、商家工商档案与邮箱清洗。
+  - `storage.py` & `excel_exporter.py`：SQLite WAL 存储引擎、原子写盘、历史 JSON 迁移、中文美化 Excel 生成。
+  - `pipeline_runner.py` & `scraper_service.py`：三步流水线编排、一键全流程、失败重试与外部导入服务层。
+  - `web_server.py` & `launcher_window.py`：本地 `127.0.0.1` HTTP 控制台（四重 CSRF 防护）及桌面启动小窗。
+- **可选环境变量**：`APP_AUTH_BASE_URL`、`APP_DOC_URL`、`APP_MALL_URL`。
+- **本地配置与数据**：参数持久化于 `scraper_config.json`，采集数据库与导出的 `.xlsx` 报表集中存放于 `output/` 目录。
+- **打包与交付**：内置 `installer/build_nuitka.ps1`，支持一键生成纯净核心目录、绿色 `.zip` 便携包及 Inno Setup `Setup.exe` 安装向导。
 
 </details>
 
 <br />
 
-## 下载安装与 3 步快速上手
+## 下载安装与快速上手
 
-### 1. 最新版高速下载（三平台 Releases 实时同步）
+### 最新版高速下载（三平台 Releases 实时同步）
 
-| 下载渠道 | 适用网络 | 最新版 `chrome-mv3.zip` 入口 |
+| 下载渠道 | 适用网络 | 最新版 `amazon-seller-scraper-v1.0.0.zip` 入口 |
 | :--- | :--- | :--- |
-| **GitCode（CSDN / AtomGit）** | 🇨🇳 国内推荐（高速直连） | [前往 GitCode Releases 下载](https://gitcode.com/luhalucn/social-media-collector/releases) |
-| **Gitee（码云）** | 🇨🇳 国内备用镜像 | [前往 Gitee Releases 下载](https://gitee.com/luhalucn/social-media-collector/releases) |
-| **GitHub（主仓库）** | 🌍 全球 / 海外 / 跨境网络 | [前往 GitHub Releases 下载](https://github.com/luhalucn/social-media-collector/releases/latest) |
+| **GitCode（CSDN / AtomGit）** | 🇨🇳 国内推荐（高速直连） | [前往 GitCode Releases 下载](https://gitcode.com/luhalucn/amazon-seller-scraper/releases) |
+| **Gitee（码云）** | 🇨🇳 国内备用镜像 | [前往 Gitee Releases 下载](https://gitee.com/luhalucn/amazon-seller-scraper/releases) |
+| **GitHub（主仓库）** | 🌍 全球 / 海外 / 跨境网络 | [前往 GitHub Releases 下载](https://github.com/luhalucn/amazon-seller-scraper/releases/latest) |
 
-### 2. ZIP 压缩包安装与无损覆盖升级
+### 客户端使用（推荐）
 
-1. 从上方任一 **Releases** 入口下载最新版 `chrome-mv3.zip`（也可在 **[官网试用引导页](https://luhalu.cn/doc/plugin.html)** 查看新手图文步骤），解压至固定目录（如 `D:\Tools\chrome-mv3`）。
-2. 打开 Chrome `chrome://extensions/`（或 Edge `edge://extensions/`），开启右上角 **「开发者模式」**。
-3. 点击左上角 **「加载已解压的扩展程序」**，选择解压后的 `chrome-mv3` 文件夹，并将插件图标固定到工具栏。
-4. **版本无损升级**：下载新版 ZIP 直接解压覆盖原目录，在扩展管理页点击刷新图标即可，**本地数据、AI 配置与登录态全量保留**。
+1. 从上方任一 **Releases** 入口下载并解压 **`amazon-seller-scraper-v1.0.0.zip`**（Windows 便携完整版，解压即用）。
+2. 双击主程序启动桌面小窗，浏览器自动打开本地工作台（`127.0.0.1`）。
+3. 顶部选择目标国家站点 → 点击 **「网页扫码登录」** 完成授权 → 填入关键词并点击 **「一键全流程 (1→2→3)」** 即可开始采集并导出 Excel。
 
-### 3. 三步开始采集 / 创作
+### 源码运行与验收测试
 
-1. **打开目标网站并登录**：进入任意支持的 17 大平台网页，点击插件弹窗完成扫码登录（可按需领取试用时长）。
-2. **唤出原生侧边栏**：点击网页右侧边缘悬浮球（可上下拖拽）或打开浏览器 Side Panel，自动加载当前平台专属控制台。
-3. **运行任务与导出**：输入关键词 / 主页链接 / 创作主题并点击开始；完成后一键查看 BI 词云大屏并导出 `.xlsx` / `.csv`。
+```bash
+# 使用 Python 运行（默认打开本地 Web 控制台 + 桌面小窗）
+python 采集软件完整.py
+
+# 使用传统 Tkinter 界面模式启动
+python 采集软件完整.py --legacy-tk
+
+# 运行全量优化验收测试套件
+python 测试文件夹/test_optimizations_suite.py
+```
 
 ## 生态联动
 
-| 产品 | 定位 | 协同方式 |
+| 产品 | 定位 | 适用场景 |
 | :--- | :--- | :--- |
-| **全域数据采集与AI创作神器**（本项目） | 浏览器侧采集 / 获客 / 创作执行端 | 原生 Side Panel 操作 17 大平台，通过 WebSocket 连接插件中枢 |
-| **[插件中枢软件 · AI 与视频生成工作台](https://luhalu.cn/doc/ai-video.html)** | 本地 AI 网关 + 视频生产 + MCP 中枢 | 提供 82+ 工具调度、本地 AI 生成、自动出片回传发布 |
-| **[亚马逊商家详细信息采集软件](https://luhalu.cn/doc/amazon.html)** | 桌面端 24 国亚马逊商家深采引擎 | 补充大规模并发、AOD 跟卖与独立代理池批处理场景 |
+| **亚马逊商家详细信息采集软件**（本项目） | 桌面端 24 国亚马逊商家深采 | 大规模关键词 / ASIN 批处理、AOD 跟卖、代理池高并发与工商详情导出 |
+| **[全域数据采集与AI创作神器](https://luhalu.cn/doc/plugin.html)** | Chrome / Edge 原生侧边栏扩展 | 17 大社媒 / 跨境（含 Amazon、eMAG、Cdiscount 等）/ AI 自动发布 |
+| **[插件中枢软件 · AI 与视频生成工作台](https://luhalu.cn/doc/ai-video.html)** | 本地 AI 网关 + 视频生成 + MCP 中枢 | AI 智能体调用、自动配音出片与浏览器自动化编排 |
 
 ## 技术交流与定制支持
 
@@ -225,8 +219,8 @@
     </td>
     <td>
       <h3>联系作者 · 交流与定制</h3>
-      <p>欢迎扫码添加微信，获取最新安装包、使用答疑、问题反馈，或咨询 <b>AI 程序定制 / 数据采集脚本 / 工作流集成</b>。</p>
-      <p>官方手册中心：<a href="https://luhalu.cn/doc/">https://luhalu.cn/doc/</a> &nbsp;·&nbsp; 插件图文教程：<a href="https://luhalu.cn/doc/plugin-guide.html">plugin-guide.html</a></p>
+      <p>欢迎扫码添加微信，获取软件安装包、代理配置答疑，或咨询 <b>跨境数据定制 / 爬虫脚本 / 自动化工具开发</b>。</p>
+      <p>官方使用指南：<a href="https://luhalu.cn/doc/amazon.html">https://luhalu.cn/doc/amazon.html</a> &nbsp;·&nbsp; 产品手册中心：<a href="https://luhalu.cn/doc/">https://luhalu.cn/doc/</a></p>
     </td>
   </tr>
 </table>
