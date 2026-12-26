@@ -1,0 +1,249 @@
+{
+  "title": "Global 24 Amazon Marketplaces Reference",
+  "source": "https://github.com/luhalucn/amazon-seller-scraper",
+  "updated": "2026-12-26",
+  "sites_count": 24,
+  "official_merchant_ids_count": 21,
+  "sites": [
+    {
+      "code": "US",
+      "region": "美洲",
+      "label": "美国 (amazon.com)",
+      "domain": "www.amazon.com",
+      "currency": "USD",
+      "default_zip": "10001",
+      "accept_language": "en-US,en;q=0.9",
+      "amazon_official_merchant_id": "ATVPDKIKX0DER"
+    },
+    {
+      "code": "CA",
+      "region": "美洲",
+      "label": "加拿大 (amazon.ca)",
+      "domain": "www.amazon.ca",
+      "currency": "CAD",
+      "default_zip": "M5V 2T6",
+      "accept_language": "en-CA,en;q=0.9,fr-CA;q=0.8",
+      "amazon_official_merchant_id": "A3DWYIK6Y9EEQB"
+    },
+    {
+      "code": "MX",
+      "region": "美洲",
+      "label": "墨西哥 (amazon.com.mx)",
+      "domain": "www.amazon.com.mx",
+      "currency": "MXN",
+      "default_zip": "06600",
+      "accept_language": "es-MX,es;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "AVDBXBAVVSXLQ"
+    },
+    {
+      "code": "BR",
+      "region": "美洲",
+      "label": "巴西 (amazon.com.br)",
+      "domain": "www.amazon.com.br",
+      "currency": "BRL",
+      "default_zip": "01001-000",
+      "accept_language": "pt-BR,pt;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A1ZZFT5FULY4LN"
+    },
+    {
+      "code": "UK",
+      "region": "欧洲",
+      "label": "英国 (amazon.co.uk)",
+      "domain": "www.amazon.co.uk",
+      "currency": "GBP",
+      "default_zip": "SW1A 1AA",
+      "accept_language": "en-GB,en;q=0.9",
+      "amazon_official_merchant_id": "A3P5ROKL5A1OLE"
+    },
+    {
+      "code": "DE",
+      "region": "欧洲",
+      "label": "德国 (amazon.de)",
+      "domain": "www.amazon.de",
+      "currency": "EUR",
+      "default_zip": "10115",
+      "accept_language": "de-DE,de;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A3JWKAKR8XB7XF"
+    },
+    {
+      "code": "FR",
+      "region": "欧洲",
+      "label": "法国 (amazon.fr)",
+      "domain": "www.amazon.fr",
+      "currency": "EUR",
+      "default_zip": "75001",
+      "accept_language": "fr-FR,fr;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A1X6FK5RDHNB96"
+    },
+    {
+      "code": "IT",
+      "region": "欧洲",
+      "label": "意大利 (amazon.it)",
+      "domain": "www.amazon.it",
+      "currency": "EUR",
+      "default_zip": "00100",
+      "accept_language": "it-IT,it;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A11IL2PNWYJU7H"
+    },
+    {
+      "code": "ES",
+      "region": "欧洲",
+      "label": "西班牙 (amazon.es)",
+      "domain": "www.amazon.es",
+      "currency": "EUR",
+      "default_zip": "28001",
+      "accept_language": "es-ES,es;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A1AT7YVPFBWXBL"
+    },
+    {
+      "code": "NL",
+      "region": "欧洲",
+      "label": "荷兰 (amazon.nl)",
+      "domain": "www.amazon.nl",
+      "currency": "EUR",
+      "default_zip": "1012",
+      "accept_language": "nl-NL,nl;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A17D2BRD4YMT0X"
+    },
+    {
+      "code": "SE",
+      "region": "欧洲",
+      "label": "瑞典 (amazon.se)",
+      "domain": "www.amazon.se",
+      "currency": "SEK",
+      "default_zip": "111 22",
+      "accept_language": "sv-SE,sv;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "ANU9KP01APNAG"
+    },
+    {
+      "code": "PL",
+      "region": "欧洲",
+      "label": "波兰 (amazon.pl)",
+      "domain": "www.amazon.pl",
+      "currency": "PLN",
+      "default_zip": "00-001",
+      "accept_language": "pl-PL,pl;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A2R2221NX79QZP"
+    },
+    {
+      "code": "BE",
+      "region": "欧洲",
+      "label": "比利时 (amazon.com.be)",
+      "domain": "www.amazon.com.be",
+      "currency": "EUR",
+      "default_zip": "1000",
+      "accept_language": "fr-BE,nl-BE;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A3Q3FYJVX702M2"
+    },
+    {
+      "code": "IE",
+      "region": "欧洲",
+      "label": "爱尔兰 (amazon.ie)",
+      "domain": "www.amazon.ie",
+      "currency": "EUR",
+      "default_zip": "D01",
+      "accept_language": "en-IE,en;q=0.9",
+      "amazon_official_merchant_id": ""
+    },
+    {
+      "code": "TR",
+      "region": "欧洲",
+      "label": "土耳其 (amazon.com.tr)",
+      "domain": "www.amazon.com.tr",
+      "currency": "TRY",
+      "default_zip": "34000",
+      "accept_language": "tr-TR,tr;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A1UNQM1SR2CHM"
+    },
+    {
+      "code": "JP",
+      "region": "亚太",
+      "label": "日本 (amazon.co.jp)",
+      "domain": "www.amazon.co.jp",
+      "currency": "JPY",
+      "default_zip": "100-0001",
+      "accept_language": "ja-JP,ja;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "AN1VRQENFRJN5"
+    },
+    {
+      "code": "AU",
+      "region": "亚太",
+      "label": "澳大利亚 (amazon.com.au)",
+      "domain": "www.amazon.com.au",
+      "currency": "AUD",
+      "default_zip": "2000",
+      "accept_language": "en-AU,en;q=0.9",
+      "amazon_official_merchant_id": "A39IBJ37TRP1C6"
+    },
+    {
+      "code": "SG",
+      "region": "亚太",
+      "label": "新加坡 (amazon.sg)",
+      "domain": "www.amazon.sg",
+      "currency": "SGD",
+      "default_zip": "018956",
+      "accept_language": "en-SG,en;q=0.9",
+      "amazon_official_merchant_id": "A19VAU5U5O7RUS"
+    },
+    {
+      "code": "IN",
+      "region": "亚太",
+      "label": "印度 (amazon.in)",
+      "domain": "www.amazon.in",
+      "currency": "INR",
+      "default_zip": "110001",
+      "accept_language": "en-IN,en;q=0.9",
+      "amazon_official_merchant_id": "AT95IG9ONZD7S"
+    },
+    {
+      "code": "CN",
+      "region": "亚太",
+      "label": "中国海外购 (amazon.cn)",
+      "domain": "www.amazon.cn",
+      "currency": "CNY",
+      "default_zip": "100000",
+      "accept_language": "zh-CN,zh;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": ""
+    },
+    {
+      "code": "AE",
+      "region": "中东与非洲",
+      "label": "阿联酋 (amazon.ae)",
+      "domain": "www.amazon.ae",
+      "currency": "AED",
+      "default_zip": "00000",
+      "accept_language": "en-AE,ar-AE;q=0.9,en;q=0.8",
+      "amazon_official_merchant_id": "A2KKU8J8O8784X"
+    },
+    {
+      "code": "SA",
+      "region": "中东与非洲",
+      "label": "沙特 (amazon.sa)",
+      "domain": "www.amazon.sa",
+      "currency": "SAR",
+      "default_zip": "11564",
+      "accept_language": "ar-SA,en;q=0.8",
+      "amazon_official_merchant_id": "A17E79C6D8DWNP"
+    },
+    {
+      "code": "EG",
+      "region": "中东与非洲",
+      "label": "埃及 (amazon.eg)",
+      "domain": "www.amazon.eg",
+      "currency": "EGP",
+      "default_zip": "11511",
+      "accept_language": "ar-EG,en;q=0.8",
+      "amazon_official_merchant_id": "ARBP9OOSHTCHU"
+    },
+    {
+      "code": "ZA",
+      "region": "中东与非洲",
+      "label": "南非 (amazon.co.za)",
+      "domain": "www.amazon.co.za",
+      "currency": "ZAR",
+      "default_zip": "2000",
+      "accept_language": "en-ZA,en;q=0.9",
+      "amazon_official_merchant_id": ""
+    }
+  ]
+}
