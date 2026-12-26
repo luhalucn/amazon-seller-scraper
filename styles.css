@@ -126,6 +126,35 @@ button { font-family: inherit; }
   background: rgba(255, 255, 255, 0.03);
 }
 .nav-pill:hover { border-color: var(--accent); background: var(--accent-soft); }
+.star-pill {
+  padding: 5px 11px;
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  border-radius: 999px;
+  color: #fbbf24 !important;
+  font-size: 0.81rem;
+  font-weight: 600;
+  background: rgba(245, 158, 11, 0.1);
+}
+.star-pill:hover { border-color: #fbbf24; background: rgba(245, 158, 11, 0.2); }
+.goodie-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(125deg, var(--accent-soft), rgba(21, 28, 44, 0.92));
+  border: 1px solid var(--accent-border);
+}
+.goodie-card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+.goodie-card p { margin: 0; color: var(--text-secondary); font-size: 0.91rem; max-width: 680px; }
+.goodie-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.star-hint {
+  margin-top: 10px !important;
+  font-size: 0.78rem !important;
+  color: #fbbf24 !important;
+}
 .mobile-toggle {
   display: none;
   background: transparent;

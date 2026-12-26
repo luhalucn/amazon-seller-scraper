@@ -59,6 +59,16 @@
 
 <br />
 
+## 🎁 免费开源数据：全球 24 国亚马逊站点与官方自营 ID 速查表
+
+即使暂不使用本软件，也可以直接免费收藏复用我们整理维护的：
+- **[Markdown 速查表：amazon-sites-reference.md](open-data/amazon-sites-reference.md)**（24 国站点域名 / 货币 / 推荐本土邮编 / 21 国官方自营 Merchant ID / Accept-Language）
+- **[机读 JSON 数据：amazon-sites-reference.json](open-data/amazon-sites-reference.json)**（开发者可直接导入项目使用）
+
+觉得有用欢迎点右上角 **★ Star** 收藏备用，后续站点更新不错过！
+
+<br />
+
 ## 界面演示
 
 <p align="center">
