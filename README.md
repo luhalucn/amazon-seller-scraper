@@ -16,7 +16,7 @@
   <img src="images/badges_row.svg" height="24" alt="v1.0.0 · Windows 桌面便携版 · 24 国亚马逊站点 · SQLite WAL + Excel · 官方手册" />
 </p>
 
-<p><a href="https://luhalu.cn/doc/intro-amazon.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/amazon.html">官网试用引导</a> · <a href="https://gitcode.com/luhalucn/amazon-seller-scraper/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/amazon-seller-scraper/releases/latest">GitHub 下载</a> · <a href="https://luhalu.cn/doc/products.html">全部产品中心</a></p>
+<p><a href="https://luhalucn.github.io/amazon-seller-scraper/">官网展示页 (GitHub Pages)</a> · <a href="https://luhalu.cn/doc/intro-amazon.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/amazon.html">官网试用引导</a> · <a href="https://gitcode.com/luhalucn/amazon-seller-scraper/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/amazon-seller-scraper/releases/latest">GitHub 下载</a></p>
 
 <p><strong>亚马逊商家详细信息采集软件</strong> 是一款面向跨境电商选品、供应链开发与 B2B 商家调研场景的 Windows 桌面采集工具。内置 <strong>SQLite WAL 高并发引擎、三层 HTTP 传输降级架构与智能代理 IP 管理池</strong>，只需输入关键词或导入 ASIN / Seller ID，即可一键完成 <strong>「搜索商品 → 提取店铺与 AOD 跟卖 → 采集工商详情与邮箱」</strong> 全流程，并导出中文美化格式 Excel 报表。</p>
 
@@ -212,15 +212,24 @@ python 测试文件夹/test_optimizations_suite.py
 
 ## 技术交流与定制支持
 
+欢迎加入交流群或添加作者微信，获取软件安装包、代理配置答疑，或咨询 **跨境数据定制 / 爬虫脚本 / 自动化工具开发**。
+
+- **QQ 交流群**：`1132553822`（数据采集运营插件交流群）
+- **官方使用指南**：[https://luhalu.cn/doc/amazon.html](https://luhalu.cn/doc/amazon.html) ｜ **产品手册中心**：[https://luhalu.cn/doc/](https://luhalu.cn/doc/)
+
 <table>
   <tr>
-    <td width="168" align="center">
-      <img src="images/wechat_contact_qr.jpg" width="148" alt="微信联系二维码" />
+    <td width="33%" align="center">
+      <img src="images/wechat_contact_qr.jpg" width="160" alt="作者微信二维码" /><br />
+      <sub><b>作者微信</b>（长期有效）</sub>
     </td>
-    <td>
-      <h3>联系作者 · 交流与定制</h3>
-      <p>欢迎扫码添加微信，获取软件安装包、代理配置答疑，或咨询 <b>跨境数据定制 / 爬虫脚本 / 自动化工具开发</b>。</p>
-      <p>官方使用指南：<a href="https://luhalu.cn/doc/amazon.html">https://luhalu.cn/doc/amazon.html</a> &nbsp;·&nbsp; 产品手册中心：<a href="https://luhalu.cn/doc/">https://luhalu.cn/doc/</a></p>
+    <td width="33%" align="center">
+      <img src="images/qq_group_qr.jpg" width="160" alt="QQ 交流群二维码" /><br />
+      <sub><b>QQ 交流群</b>（群号 <code>1132553822</code>）</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="images/wechat_group_qr.jpg" width="160" alt="微信交流群二维码" /><br />
+      <sub><b>微信交流群</b>（至 1月2日有效，失效请加作者微信）</sub>
     </td>
   </tr>
 </table>
