@@ -249,17 +249,13 @@ python 测试文件夹/test_optimizations_suite.py
 
 <table>
   <tr>
-    <td width="33%" align="center">
+    <td width="50%" align="center">
       <img src="images/wechat_contact_qr.jpg" width="160" alt="作者微信二维码" /><br />
       <sub><b>作者微信</b>（长期有效）</sub>
     </td>
-    <td width="33%" align="center">
+    <td width="50%" align="center">
       <img src="images/qq_group_qr.jpg" width="160" alt="QQ 交流群二维码" /><br />
       <sub><b>QQ 交流群</b>（群号 <code>1132553822</code>）</sub>
-    </td>
-    <td width="33%" align="center">
-      <img src="images/wechat_group_qr.jpg" width="160" alt="微信交流群二维码" /><br />
-      <sub><b>微信交流群</b>（至 1月2日有效，失效请加作者微信）</sub>
     </td>
   </tr>
 </table>
