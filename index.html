@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>亚马逊商家详细信息采集软件 · 星辰数科｜24 国卖家工商档案采集工作台</title>
+  <meta name="description" content="覆盖全球 24 国亚马逊站点的一键式卖家工商档案采集桌面工作台：关键词搜 ASIN → BuyBox 与 AOD 跟卖提取 → 公司名/税号/地址/电话/邮箱导出美化 Excel。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="亚马逊商家详细信息采集软件 · 星辰数科" />
+  <meta property="og:description" content="Windows 绿色便携版，内置 SQLite WAL、三层 HTTP 传输与智能代理 IP 池，三端高速下载。" />
+  <meta property="og:image" content="images/showcase_workbench.png" />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="amber">
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="images/logo.png" alt="Logo" class="brand-logo" />
+        <span>亚马逊商家信息采集软件</span>
+        <span class="brand-sub">· 星辰数科</span>
+      </a>
+      <button type="button" class="mobile-toggle" aria-label="菜单">☰</button>
+      <nav class="nav-links">
+        <a href="#features">核心功能</a>
+        <a href="#pipeline">三步流程</a>
+        <a href="#screenshots">界面演示</a>
+        <a href="#compare">对比</a>
+        <a href="#faq">常见问题</a>
+        <a href="#download" class="nav-pill">下载 v1.0.0</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">v1.0.0 · Windows 便携版 · 24 国亚马逊站点</div>
+        <h1>覆盖全球 24 国站点的<br /><span class="grad">亚马逊卖家工商档案采集台</span></h1>
+        <p class="hero-lead">
+          面向跨境电商选品、供应链开发与 B2B 商家调研的桌面工作台。内置
+          <strong>SQLite WAL 高并发引擎、三层 HTTP 传输降级与智能代理 IP 池</strong>，一键打通
+          <strong>「关键词搜 ASIN → 店铺与 AOD 跟卖 → 工商详情与邮箱」</strong> 并导出中文美化 Excel。
+        </p>
+        <div class="cta-row">
+          <a href="#download" class="btn btn-primary">下载便携完整版 (36.72 MB)</a>
+          <a href="https://github.com/luhalucn/amazon-seller-scraper" class="btn btn-secondary" target="_blank" rel="noopener">查看 GitHub 主仓</a>
+          <a href="https://luhalu.cn/doc/intro-amazon.html" class="btn btn-secondary" target="_blank" rel="noopener">官网详细介绍</a>
+        </div>
+        <div class="trust-pills">
+          <span>免装 Python 环境</span>
+          <span>21 国自营自动过滤</span>
+          <span>本地 127.0.0.1 服务</span>
+          <span>四重 CSRF 防护</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>核心功能</h2>
+          <p>专为大规模跨境卖家调研与高并发稳定采集打磨的桌面工程架构。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>🌍 24 国站点全覆盖</h3>
+            <p>覆盖美/加/墨/巴及英/德/法/意/西等全球 24 大站点，内置本土推荐邮编（如 US <span class="code-inline">10001</span>）与 <strong>21 国官方自营 Seller ID</strong> 过滤。</p>
+          </article>
+          <article class="card">
+            <h3>⚡ 三步流程 + AOD 跟卖</h3>
+            <p>支持一键全流程 <span class="code-inline">1→2→3</span>；收紧版 BuyBox 解析器杜绝广告位污染，可选开启 <strong>AOD 跟卖卖家提取</strong> 与失败项一键重试。</p>
+          </article>
+          <article class="card">
+            <h3>🔀 三层 HTTP 传输引擎</h3>
+            <p><span class="code-inline">curl_cffi</span> → <span class="code-inline">requests</span> → <span class="code-inline">curl.exe</span> 自动降级兜底，搭配指纹轮换与死代理快速熔断。</p>
+          </article>
+          <article class="card">
+            <h3>🛡️ 智能代理 IP 池</h3>
+            <p>支持 API 提取或直填多行 <span class="code-inline">IP:PORT</span>（留空直连）；自定义上限、TTL 与 ±30% 随机延迟，遇验证码或死链立即淘汰。</p>
+          </article>
+          <article class="card">
+            <h3>🏢 工商档案与邮箱清洗</h3>
+            <p>精准提取法定公司名、注册号 / VAT 税号、营业地址、客服电话与公开邮箱，多语种国家智能推断去噪。</p>
+          </article>
+          <article class="card">
+            <h3>📊 SQLite WAL + Excel</h3>
+            <p>高并发读写防锁库、原子写盘与历史 JSON 无感迁移；内置全文检索分页，三步结果均可一键导出美化中文 <span class="code-inline">.xlsx</span>。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Pipeline -->
+    <section class="section" id="pipeline">
+      <div class="container">
+        <div class="section-head">
+          <h2>一键三步采集流水线</h2>
+          <p>既可全自动连续跑完 1→2→3，也支持导入外部 ASIN / Seller ID 从任意步骤切入。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3><span class="step-num">1</span>关键词批量搜 ASIN</h3>
+            <ul>
+              <li>多行手动输入或导入 TXT 关键词列表</li>
+              <li>自定义每词采集页数，或勾选「采集到底」</li>
+              <li>配合邮编与 Cookie 稳定本土配送地</li>
+              <li>支持跳过第一步，直接导入外部 ASIN</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><span class="step-num">2</span>提取店铺与跟卖</h3>
+            <ul>
+              <li>收紧 BuyBox 解析，防广告与推荐模块污染</li>
+              <li>开启 <strong>AOD 跟卖提取</strong>挖掘多卖家商品</li>
+              <li>自动过滤 21 国官方自营，仅留第三方卖家</li>
+              <li>支持直接导入外部 Seller ID 列表</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><span class="step-num">3</span>工商详情与邮箱</h3>
+            <ul>
+              <li>深采法定公司名、VAT 税号与营业地址</li>
+              <li>提取电话与电子邮箱，自动过滤无效占位符</li>
+              <li>多语种国家字段智能归一化整理</li>
+              <li>每步支持<strong>失败项一键重试</strong>与断点续采</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <h2>界面演示</h2>
+          <p>现代本地 Web 控制台 + 桌面启停小窗，全部为真实运行截图，点击可放大。</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot-card full">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>本地 Web 采集工作台 · 24 国站点与一键三步流水线</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="现代本地 Web 采集工作台 · 24 国站点切换、一键三步流水线、关键词批量导入与实时日志">
+              <img src="images/showcase_workbench.png" alt="亚马逊商家信息采集工作台" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">24 国站点切换、一键三步流水线、关键词批量导入与实时分级日志</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>代理池与并发参数配置</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="代理 IP 池、站点 Cookie、并发线程与 AOD 跟卖参数配置">
+              <img src="images/showcase_proxy_config.png" alt="代理 IP 池与并发参数配置" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">代理 IP 池、站点 Cookie、并发线程与 AOD 跟卖参数配置</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>账号登录与授权弹窗</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="零跨域官网网页扫码授权 / 本页扫码 / 账密与卡密激活">
+              <img src="images/showcase_web_login.png" alt="账号登录与会员授权弹窗" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">零跨域官网网页扫码授权 / 本页扫码 / 账密与卡密激活</figcaption>
+          </figure>
+          <figure class="shot-card full">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>功能全景脑图</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="亚马逊商家详细信息采集软件功能全景图">
+              <img src="images/feature_mindmap.svg" alt="功能全景图" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">三层传输 · 智能代理池 · SQLite WAL 架构全景图</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <h2>对比传统人工 / 浏览器插件方案</h2>
+          <p>适合需要大批量、跨国别、带代理池高并发的供应链与 B2B 商家开发团队。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>对比维度</th>
+                <th>亚马逊商家详细信息采集软件</th>
+                <th>人工查询 / 普通脚本</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>站点与自营过滤</td><td class="yes">✓ 内置 24 国邮编 + 21 国自营 ID 自动排除</td><td>需手动切配送地与肉眼筛除</td></tr>
+              <tr><td>AOD 跟卖挖掘</td><td class="yes">✓ 自动识别 BuyBox + 多卖家跟卖清单</td><td>逐个点开弹窗，极易漏采</td></tr>
+              <tr><td>网络与代理容错</td><td class="yes">✓ 三层传输降级 + 死代理/验证码即时淘汰</td><td>遇风控即整批卡死崩溃</td></tr>
+              <tr><td>数据存储与导出</td><td class="yes">✓ SQLite WAL 防锁库 + 全文检索 + 美化 Excel</td><td>CSV 易乱码、大文件易丢失</td></tr>
+              <tr><td>交付部署</td><td class="yes">✓ Nuitka 原生编译便携包，解压双击即用</td><td>需配 Python / 依赖环境</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>常见问题（FAQ）</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq" open>
+            <summary>需要自己安装 Python 或配置环境变量吗？</summary>
+            <div class="faq-body">不需要。发布的 <code>amazon-seller-scraper-v1.0.0.zip</code> 已通过 Nuitka 原生编译并打包好运行依赖，解压后双击主程序即可启动桌面小窗并自动打开本地控制台。</div>
+          </details>
+          <details class="faq">
+            <summary>必须购买代理 IP 才能使用吗？</summary>
+            <div class="faq-body">非强制。小规模采集时代理池留空即可直接走本机网络；如需高并发大规模跑 24 国站点，强烈建议填入提取 API 链接或多行 <code>IP:PORT</code> 代理。</div>
+          </details>
+          <details class="faq">
+            <summary>采集中途网络抖动或部分失败怎么办？</summary>
+            <div class="faq-body">软件采用 SQLite WAL 与原子写盘机制，已采集数据实时安全落库；每一步均内置「失败项一键重试」，支持断点增量续采。</div>
+          </details>
+          <details class="faq">
+            <summary>与你们的 Chrome 浏览器插件有什么区别？</summary>
+            <div class="faq-body">浏览器插件适合 17 大平台轻量采集、AI 评论回复与自动发布；本桌面软件专为<strong>亚马逊 24 国大规模并发、AOD 跟卖深采与独立代理池批处理</strong>打造，两者互补。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Contact -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>下载与技术交流</h2>
+          <p>三端 Releases 实时同步，支持免登录高速下载与 SHA-256 完整性校验。</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>📥 获取最新版本（v1.0.0）</h3>
+            <div class="dl-list">
+              <a class="dl-item" href="https://gitcode.com/luhalucn/amazon-seller-scraper/releases" target="_blank" rel="noopener">
+                <span><strong>GitCode Releases</strong><small>CSDN / AtomGit · 国内直连高速</small></span>
+                <span class="dl-badge">国内推荐</span>
+              </a>
+              <a class="dl-item" href="https://github.com/luhalucn/amazon-seller-scraper/releases/latest" target="_blank" rel="noopener">
+                <span><strong>GitHub Releases</strong><small>amazon-seller-scraper-v1.0.0.zip · 36.72 MB</small></span>
+                <span class="dl-badge global">全球直连</span>
+              </a>
+              <a class="dl-item" href="https://gitee.com/luhalucn/amazon-seller-scraper/releases" target="_blank" rel="noopener">
+                <span><strong>Gitee Releases</strong><small>码云镜像 · 附高速直链</small></span>
+                <span class="dl-badge global">备用镜像</span>
+              </a>
+            </div>
+            <div class="checksum-row">
+              <code title="BA2441672E00181336A342DC621C85D8A6BD1019E5AABFECF9D7B7C43CB8A209">SHA-256: BA2441672E00181336A342DC621C85D8A6BD1019E5AABFECF9D7B7C43CB8A209</code>
+              <button type="button" class="copy-btn" data-copy="BA2441672E00181336A342DC621C85D8A6BD1019E5AABFECF9D7B7C43CB8A209" data-toast="已复制 SHA-256 校验值">复制</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>🤝 联系作者与生态矩阵</h3>
+            <div class="contact-grid">
+              <img src="images/wechat_contact_qr.jpg" alt="微信联系二维码" class="qr-thumb" data-lightbox data-caption="微信扫码：安装包答疑 / 代理配置 / 跨境脚本定制" />
+              <div>
+                <p>扫码添加微信，获取代理配置指导、使用答疑，或咨询 <strong>跨境数据定制 / 爬虫脚本 / 自动化工具开发</strong>。</p>
+                <ul>
+                  <li><a href="https://luhalu.cn/doc/amazon.html" target="_blank" rel="noopener">官方使用指南</a> · <a href="https://luhalu.cn/doc/intro-amazon.html" target="_blank" rel="noopener">产品详细介绍</a></li>
+                  <li><a href="https://luhalucn.github.io/social-media-collector/" target="_blank" rel="noopener">全域数据采集与AI创作神器（插件）</a></li>
+                  <li><a href="https://luhalu.cn/doc/ai-video.html" target="_blank" rel="noopener">插件中枢 · AI 与视频生成工作台</a></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 星辰数科（<a href="https://luhalu.cn" target="_blank" rel="noopener">luhalu.cn</a>） · 仅作软件发布与使用文档展示</div>
+      <div class="footer-links">
+        <a href="https://github.com/luhalucn/amazon-seller-scraper" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitcode.com/luhalucn/amazon-seller-scraper" target="_blank" rel="noopener">GitCode</a>
+        <a href="https://gitee.com/luhalucn/amazon-seller-scraper" target="_blank" rel="noopener">Gitee</a>
+        <a href="https://luhalu.cn/doc/products.html" target="_blank" rel="noopener">全部产品</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-cap" id="lightbox-cap"></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
